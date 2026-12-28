@@ -1,0 +1,5 @@
+namespace lesson07
+
+test "answer - Test" {
+    assert answer() == "learn.main"
+}

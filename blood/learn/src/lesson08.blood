@@ -1,0 +1,5 @@
+namespace lesson08
+
+pub fn answer() -> str {
+    "blood update"
+}

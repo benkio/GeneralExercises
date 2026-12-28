@@ -1,0 +1,5 @@
+namespace lesson08
+
+test "answer - Test" {
+    assert answer() == "blood update"
+}

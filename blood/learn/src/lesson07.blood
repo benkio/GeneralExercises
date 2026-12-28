@@ -1,0 +1,5 @@
+namespace lesson07
+
+pub fn answer() -> str {
+    "learn.main"
+}
