@@ -1,4 +1,6 @@
 * Blood Programming language Exercises
 
-Starting from: https://blood.tools/learn/
-Another tutorial here: https://github.com/jkindrix/blood/blob/main/docs/TUTORIAL.md
+** Tutorials
+- [[https://blood.tools/learn/][Blood Tools Learn]]
+- [[https://thebookofblood.org/introduction.html][The Book of Blood]]
+- [[https://github.com/jkindrix/blood/blob/main/docs/TUTORIAL.md][Tutorial From the Blood Creator]]
