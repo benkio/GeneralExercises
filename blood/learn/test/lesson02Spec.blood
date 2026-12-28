@@ -1,0 +1,5 @@
+namespace lesson02
+
+test "answer - Test" {
+    assert answer() == "0.0.20"
+}

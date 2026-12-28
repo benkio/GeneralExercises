@@ -1,0 +1,3 @@
+* Blood Programming language Exercises
+
+Starting from: https://blood.tools/learn/

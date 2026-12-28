@@ -1,0 +1,5 @@
+Package {
+    name: "learn"
+    version: "0.1.0"
+    entry: "learn.main"
+}
