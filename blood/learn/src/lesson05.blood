@@ -1,0 +1,5 @@
+namespace lesson05
+
+pub fn answer() -> u64 {
+    4 + 5 * 2
+}

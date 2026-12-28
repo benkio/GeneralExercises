@@ -1,0 +1,5 @@
+namespace lesson04
+
+test "answer - Test" {
+    assert answer() == "Hello, World!"
+}

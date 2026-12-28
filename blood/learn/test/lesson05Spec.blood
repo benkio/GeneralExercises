@@ -1,0 +1,7 @@
+namespace lesson05
+
+test "answer - Test" {
+    // fail cases=1: blood failure: assert failed in learn:lesson05.answer - Test (test/lesson05Spec.blood:4)
+    // 14 != 9
+    assert answer() == 14
+}

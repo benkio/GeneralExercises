@@ -1,6 +1,11 @@
 namespace learn
 
-pub fn main() needs { std.sys.Stdio } fails { std.sys.IoError } {
+pub fn main()
+    needs { std.sys.Stdio }
+    fails { std.sys.IoError }
+{
     std.sys.Stdio.write_out("lesson02: ${lesson02.answer()}\n")?
-    std.sys.Stdio.write_out("lesson03: ${lesson03.answer()}")?
+    std.sys.Stdio.write_out("lesson03: ${lesson03.answer()}\n")?
+    std.sys.Stdio.write_out("lesson04: ${lesson04.answer()}\n")?
+    std.sys.Stdio.write_out("lesson05: ${lesson05.answer()}\n")?
 }

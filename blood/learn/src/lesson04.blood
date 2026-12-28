@@ -1,0 +1,5 @@
+namespace lesson04
+
+pub fn answer() -> str {
+    "Hello, World!"
+}

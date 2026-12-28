@@ -1,0 +1,5 @@
+namespace lesson03
+
+pub fn answer() -> str {
+    "main"
+}
