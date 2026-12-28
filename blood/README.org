@@ -1,3 +1,4 @@
 * Blood Programming language Exercises
 
 Starting from: https://blood.tools/learn/
+Another tutorial here: https://github.com/jkindrix/blood/blob/main/docs/TUTORIAL.md
