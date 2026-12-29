@@ -1,0 +1,7 @@
+namespace lesson09
+
+pub fn answer() -> u64 {
+    let x = 7u64
+    x = x + 5
+    x
+}

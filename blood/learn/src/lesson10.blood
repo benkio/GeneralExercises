@@ -1,0 +1,6 @@
+namespace lesson10
+
+pub fn answer() -> u64 {
+    let seconds = 60u64
+    seconds * 3
+}

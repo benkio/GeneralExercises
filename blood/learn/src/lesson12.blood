@@ -1,0 +1,6 @@
+namespace lesson12
+
+pub fn answer() -> str {
+    let name = "Sam"
+    "Hi, $name"
+}

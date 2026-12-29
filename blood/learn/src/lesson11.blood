@@ -1,0 +1,5 @@
+namespace lesson11
+
+pub fn answer() -> i32 {
+    5 - 8
+}
