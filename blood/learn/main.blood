@@ -13,4 +13,5 @@ pub fn main()
     std.sys.Stdio.write_out("lesson08: ${lesson08.answer()}\n")?
     std.sys.Stdio.write_out("lesson09: ${lesson09.answer()}\n")?
     std.sys.Stdio.write_out("lesson10: ${lesson10.answer()}\n")?
+    std.sys.Stdio.write_out("lesson11: ${lesson11.answer()}\n")?
 }
