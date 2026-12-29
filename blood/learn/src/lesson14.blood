@@ -1,0 +1,5 @@
+namespace lesson14
+
+pub fn answer(score: u64) -> u64 {
+    if score > 10 { 1 } else { 0 }
+}

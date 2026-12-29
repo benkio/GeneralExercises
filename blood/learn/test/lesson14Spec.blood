@@ -1,0 +1,8 @@
+namespace lesson14
+
+test "answer - Test 10" {
+    assert answer(10) == 0
+}
+test "answer - Test 11" {
+    assert answer(11) == 1
+}
