@@ -1,0 +1,6 @@
+namespace lesson17
+
+pub fn answer() -> u64 {
+    let vec: Vec<u64> = [0, 1, 2, 3]
+    vec.get_cloned(5) ?? 99
+}
