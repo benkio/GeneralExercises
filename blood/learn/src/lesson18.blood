@@ -1,0 +1,9 @@
+namespace lesson18
+
+pub struct Frame { height: u64, width: u64 }
+
+pub fn answer() -> u64 {
+    let frame: Frame = Frame { height: 3, width: 4 }
+    frame.height = 6
+    frame.height * frame.width
+}
