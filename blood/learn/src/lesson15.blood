@@ -1,0 +1,9 @@
+namespace lesson15
+
+pub fn answer() -> u64 {
+    let result = 0u64
+    for n in 0..=4 {
+        result = result + n
+    }
+    result
+}
