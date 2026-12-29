@@ -1,0 +1,6 @@
+namespace lesson19
+
+pub fn answer() -> u64 {
+    let opt: Option<u64> = .None
+    match opt { .Some(x) => x, .None => 0 }
+}
