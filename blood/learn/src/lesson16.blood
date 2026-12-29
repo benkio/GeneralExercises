@@ -1,0 +1,7 @@
+namespace lesson16
+
+pub fn twice(x: u64) -> u64 { x * 2 }
+
+pub fn answer() -> u64 {
+    twice(7)
+}

@@ -1,0 +1,5 @@
+namespace lesson16
+
+test "answer - Test" {
+    assert answer() == 14
+}
