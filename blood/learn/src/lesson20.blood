@@ -1,4 +1,5 @@
 namespace lesson20
+
 namespace lesson20.helper
 
 pub fn double(n: u64) -> u64 { n * 2 }
