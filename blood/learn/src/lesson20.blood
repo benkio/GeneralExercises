@@ -1,0 +1,8 @@
+namespace lesson20
+namespace lesson20.helper
+
+pub fn double(n: u64) -> u64 { n * 2 }
+
+namespace lesson20
+
+pub fn answer() -> u64 { lesson20.helper.double(8) }

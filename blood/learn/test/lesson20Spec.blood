@@ -1,0 +1,5 @@
+namespace lesson20
+
+test "answer - Test" {
+    assert lesson20.answer() == 16
+}
