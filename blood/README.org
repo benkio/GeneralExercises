@@ -2,5 +2,6 @@
 
 ** Tutorials
 - [[https://blood.tools/learn/][Blood Tools Learn]]
+- [[https://blood.so/learn/][Blood.so learn]]
 - [[https://thebookofblood.org/introduction.html][The Book of Blood]]
 - [[https://github.com/jkindrix/blood/blob/main/docs/TUTORIAL.md][Tutorial From the Blood Creator]]

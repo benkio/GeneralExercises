@@ -1,0 +1,17 @@
+namespace lesson21
+
+namespace lesson21.config
+
+pub fn small() -> u64 {
+    4
+}
+
+pub fn large() -> u64 {
+    16
+}
+
+namespace lesson21
+
+pub fn answer() -> u64 {
+    lesson21.config.large()
+}
